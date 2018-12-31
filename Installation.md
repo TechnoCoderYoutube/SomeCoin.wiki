@@ -1,4 +1,5 @@
 1. write this code to get our source code. Source code of the Ec-20 Token is somecoin.bol
+
 `Git clone https://github.com/TechnoCoderYoutube/SomeCoin`
 
 2. Put the code to [Remix Ethereum](https://remix.ethereum.org/) than select the
