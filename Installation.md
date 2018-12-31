@@ -1,4 +1,4 @@
-1. write this code to get our source code. Source code of the Ec-20 Token is somecoin.bol
+1. Write this code on your terminal or on your Git Bash to get our source code. Source code of the Ec-20 Token is somecoin.bol
 
 `Git clone https://github.com/TechnoCoderYoutube/SomeCoin`
 
