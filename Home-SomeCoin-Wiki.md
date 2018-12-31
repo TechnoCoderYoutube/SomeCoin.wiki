@@ -1,2 +1,2 @@
-# Welcome You can search between pages by clicking to the list materials
+# Welcome
 * [SomeCoin API](https://github.com/TechnoCoderYoutube/SomeCoin/wiki/SomeCoin-API)
